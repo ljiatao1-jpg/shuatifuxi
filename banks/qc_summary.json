@@ -1,0 +1,430 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-20T07:31:04Z",
+  "totals": {
+    "activeSubjects": 6,
+    "reservedSubjects": 2,
+    "objectiveTotal": 7199,
+    "singleTotal": 6313,
+    "multiTotal": 822,
+    "judgeTotal": 64,
+    "a3a4Total": 621,
+    "caseGroupTotal": 217,
+    "subjectiveTotal": 776,
+    "errataAttachedTotal": 46,
+    "errataSubjectTotal": 58,
+    "quickNotesTotal": 24,
+    "mindMapsTotal": 47,
+    "diagramsTotal": 62,
+    "dedupRemovedTotal": 688,
+    "ocrWhitespaceFixedTotal": 2458
+  },
+  "subjects": [
+    {
+      "id": "stomatology",
+      "name": "口腔医学",
+      "status": "active",
+      "rawObjectiveParsed": 516,
+      "rawSubjectiveParsed": 70,
+      "nearDuplicatesDetected": 30,
+      "stats": {
+        "objectiveTotal": 428,
+        "byType": {
+          "single": 398,
+          "multi": 30,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 69,
+        "byCardType": {
+          "term_zh": 0,
+          "term_en": 8,
+          "short_answer": 51,
+          "case_analysis": 10
+        },
+        "errataAttachedCount": 13,
+        "errataSubjectCount": 10,
+        "quickNotesCount": 4,
+        "mindMapsCount": 9,
+        "diagramsCount": 12,
+        "dedupRemovedCount": 88,
+        "ocrWhitespaceFixedCount": 27
+      },
+      "anomalies": [
+        "url01_口腔科学 _ 考前佛脚.md: 含 60 道 A1 单选题但原文未附标准答案键（已从客观题库跳过，避免产生无答案无效题目；同文件内带参考答案的简答/病例已收录至主观闪卡）。",
+        "检测到 30 组同题干同答案近重复变体（已保留供临床情境对比，未静默删除）。"
+      ],
+      "excludedSources": [
+        {
+          "path": "口腔医学/口腔医学佛脚题库_lMVTxQ6E_516题.md",
+          "reason": "与口腔医学佛脚题库_lMVTxQ6E_516题.json 完全同源重复，以结构化 JSON 为准"
+        },
+        {
+          "path": "口腔医学/学长经验与攻略/url05_口腔医学 _ 选择题汇总（2604）.md",
+          "reason": "非标准 A-E 选项结构（多为回忆考点条文且缺标准答案键），不纳入客观题库"
+        },
+        {
+          "path": "口腔医学/口腔科学全章节系统复习讲义_高亮重点导图解剖版.docx",
+          "reason": "对应 .md 源码的编译版 Word 讲义，避免重复解析"
+        },
+        {
+          "path": "口腔医学/口腔科学_考前20分钟英文数字与牙位极限速记单.docx",
+          "reason": "对应 .md 源码的编译版 Word 速记单，避免重复解析"
+        }
+      ]
+    },
+    {
+      "id": "general_medicine",
+      "name": "全科医学",
+      "status": "active",
+      "rawObjectiveParsed": 350,
+      "rawSubjectiveParsed": 152,
+      "nearDuplicatesDetected": 23,
+      "stats": {
+        "objectiveTotal": 267,
+        "byType": {
+          "single": 248,
+          "multi": 19,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 149,
+        "byCardType": {
+          "term_zh": 44,
+          "term_en": 56,
+          "short_answer": 39,
+          "case_analysis": 10
+        },
+        "errataAttachedCount": 8,
+        "errataSubjectCount": 14,
+        "quickNotesCount": 5,
+        "mindMapsCount": 9,
+        "diagramsCount": 10,
+        "dedupRemovedCount": 83,
+        "ocrWhitespaceFixedCount": 3
+      },
+      "anomalies": [
+        "全科 期末真题.docx: 成功解析 87 道标准化单选；文末 292 段 A/B 卷回忆条文/截图（无完整选项或为内嵌图片）已跳过客观题解析，核心考点已整合入讲义主观题。",
+        "全科11年卷子标注版.pdf: 6 题缺少答案或选项已过滤。",
+        "s3_课后测验1至11讲97题汇总.md: 共解析 97 题；其中 94 题原资料仅录正解未录干扰项（已补齐占位选项并标记 '缺干扰项'，与期末真题/11年卷重合部分已在去重时优先保留完整 5 选项版）。",
+        "检测到 23 组同题干同答案近重复变体（已保留供临床情境对比，未静默删除）。"
+      ],
+      "excludedSources": [
+        {
+          "path": "全科医学/全科期末往年题.pdf",
+          "reason": "与全科 期末真题.docx 内容重复（且 Word 版含完整文本解析），剔除以防重复"
+        },
+        {
+          "path": "全科医学/全科11年卷子.pdf",
+          "reason": "未标注答案版本，已由全科11年卷子标注版.pdf 替代"
+        },
+        {
+          "path": "全科医学/学长经验与攻略/s6_名解问答重点与11年试题.md#2011年试题部分",
+          "reason": "后半部分 11 年试题与全科11年卷子标注版.pdf 完全重合，仅提取前半部分名解与问答"
+        },
+        {
+          "path": "全科医学/学长经验与攻略/s4_21年AB卷整合版.md",
+          "reason": "核心考题与回忆病例已整合入全科医学全章节系统复习讲义.md 与速记单，留作辅助参考"
+        }
+      ]
+    },
+    {
+      "id": "neuropsychiatry",
+      "name": "神经精神病学",
+      "status": "active",
+      "rawObjectiveParsed": 508,
+      "rawSubjectiveParsed": 182,
+      "nearDuplicatesDetected": 8,
+      "stats": {
+        "objectiveTotal": 413,
+        "byType": {
+          "single": 402,
+          "multi": 11,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 182,
+        "byCardType": {
+          "term_zh": 46,
+          "term_en": 27,
+          "short_answer": 102,
+          "case_analysis": 7
+        },
+        "errataAttachedCount": 7,
+        "errataSubjectCount": 7,
+        "quickNotesCount": 4,
+        "mindMapsCount": 9,
+        "diagramsCount": 11,
+        "dedupRemovedCount": 95,
+        "ocrWhitespaceFixedCount": 81
+      },
+      "anomalies": [
+        "答案冲突去重: 保留 [v_mCr14l#28 ans=A]，剔除同题不同答 [rMVTKPB0#49 ans=B]（题干: 右侧中枢性舌肌瘫痪的表现有：...）",
+        "答案冲突去重: 保留 [v_mCr14l#23 ans=C]，剔除同题不同答 [rMVTKPB0#163 ans=D]（题干: 下列何种疾病是面神经炎?...）",
+        "答案冲突去重: 保留 [v_mCr14l#14 ans=B]，剔除同题不同答 [rMVTKPB0#175 ans=D]（题干: 蛛网膜下腔出血体征方面最主要的是:...）",
+        "答案冲突去重: 保留 [rMVTKPB0#150 ans=B]，剔除同题不同答 [rMVTKPB0#831 ans=D]（题干: 关于失语症，哪项是正确的?...）",
+        "检测到 8 组同题干同答案近重复变体（已保留供临床情境对比，未静默删除）。"
+      ],
+      "excludedSources": [
+        {
+          "path": "神经精神病学/神经精神病学题库_v_mCr14l_255题.md",
+          "reason": "与对应 .json 文件完全同源重复"
+        },
+        {
+          "path": "神经精神病学/神经精神病学题库_rMVTKPB0_253题.md",
+          "reason": "与对应 .json 文件完全同源重复"
+        },
+        {
+          "path": "神经精神病学/神经系统遗传性疾病/视频1.mp4 & NF1MR.mp4",
+          "reason": "教学视频文件体积较大且属授课素材，不纳入静态题库资产"
+        }
+      ]
+    },
+    {
+      "id": "ophthalmology",
+      "name": "眼科学",
+      "status": "active",
+      "rawObjectiveParsed": 4321,
+      "rawSubjectiveParsed": 202,
+      "nearDuplicatesDetected": 106,
+      "stats": {
+        "objectiveTotal": 3994,
+        "byType": {
+          "single": 3334,
+          "multi": 660,
+          "judge": 0,
+          "a3a4": 611
+        },
+        "caseGroupCount": 215,
+        "subjectiveTotal": 183,
+        "byCardType": {
+          "term_zh": 75,
+          "term_en": 46,
+          "short_answer": 49,
+          "case_analysis": 13
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 12,
+        "quickNotesCount": 6,
+        "mindMapsCount": 12,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 327,
+        "ocrWhitespaceFixedCount": 773
+      },
+      "anomalies": [
+        "答案冲突去重: 保留 [眼科历年真题#44548 ans=E]，剔除同题不同答 [qM5TMPV8#167 ans=A]（题干: 以下关于斜视的叙述哪项不正确( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#333705 ans=B]，剔除同题不同答 [qM5TMPV8#175 ans=E]（题干: 以下哪项不属于沙眼晚期并发症( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#48102 ans=C]，剔除同题不同答 [qM5TMPV8#219 ans=A]（题干: 激素类眼药水不能用于哪种角膜病( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#53772 ans=A]，剔除同题不同答 [qM5TMPV8#223 ans=C]（题干: 一患者因头痛，视力下降入院，考虑青光眼。最基本的检查项目有( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#351019 ans=C]，剔除同题不同答 [qM5TMPV8#326 ans=A]（题干: 正常成人中24小时眼压波动范围不应( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#350125 ans=B]，剔除同题不同答 [qM5TMPV8#360 ans=A]（题干: 新生儿泪囊炎的主要原因是( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#350126 ans=B]，剔除同题不同答 [qM5TMPV8#361 ans=D]（题干: 泪道冲洗时，水从上泪点返出，其阻塞部位可能在( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#350131 ans=B]，剔除同题不同答 [qM5TMPV8#366 ans=D]（题干: 前葡萄膜炎的诊断至少具备的体征是( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#350950 ans=C]，剔除同题不同答 [qM5TMPV8#374 ans=D]（题干: 双眼同侧偏盲可见于( )...）",
+        "答案冲突去重: 保留 [眼科历年真题#350952 ans=E]，剔除同题不同答 [qM5TMPV8#376 ans=A]（题干: 下列哪项不是风牵偏视的体征( )...）",
+        "答案冲突去重: 保留 [Nr6aRpxP#49 ans=D]，剔除同题不同答 [Ov6ayMyr#220 ans=C]（题干: 后天性上睑下垂的病因不包括( )...）",
+        "本科目无独立临床/解剖图解文件夹（diagramsCount = 0），已正常标注。",
+        "检测到 106 组同题干同答案近重复变体（已保留供临床情境对比，未静默删除）。"
+      ],
+      "excludedSources": [
+        {
+          "path": "眼科学/第四章课前作业.docx",
+          "reason": "误放的全科医学第四章课前作业文件，严禁混入眼科学题库"
+        },
+        {
+          "path": "眼科学/第四章课前作业.pdf",
+          "reason": "同上误放的全科医学第四章课前作业 PDF"
+        },
+        {
+          "path": "眼科学历年真题_佛脚刷题_完整导出.json",
+          "reason": "工作区根目录重复副本，与眼科学/眼科学历年真题_佛脚刷题_完整导出.json 完全一致"
+        },
+        {
+          "path": "眼科学历年真题_佛脚刷题_完整导出.md",
+          "reason": "工作区根目录重复 Markdown 副本"
+        },
+        {
+          "path": "眼科学/*.md (题库同源导出)",
+          "reason": "6 份题库 .md 与对应 .json 完全同源重复"
+        }
+      ]
+    },
+    {
+      "id": "ent",
+      "name": "耳鼻喉",
+      "status": "active",
+      "rawObjectiveParsed": 1295,
+      "rawSubjectiveParsed": 110,
+      "nearDuplicatesDetected": 7,
+      "stats": {
+        "objectiveTotal": 1202,
+        "byType": {
+          "single": 1036,
+          "multi": 102,
+          "judge": 64,
+          "a3a4": 10
+        },
+        "caseGroupCount": 2,
+        "subjectiveTotal": 108,
+        "byCardType": {
+          "term_zh": 10,
+          "term_en": 53,
+          "short_answer": 39,
+          "case_analysis": 6
+        },
+        "errataAttachedCount": 18,
+        "errataSubjectCount": 9,
+        "quickNotesCount": 3,
+        "mindMapsCount": 8,
+        "diagramsCount": 29,
+        "dedupRemovedCount": 93,
+        "ocrWhitespaceFixedCount": 679
+      },
+      "anomalies": [
+        "url2_耳鼻喉 _ 考前佛脚.md: 含 60 道 A1 单选题但原文未附标准答案键（已从客观题库跳过，避免产生无答案无效题目；同文件内带参考答案的简答/病例已收录至主观闪卡）。",
+        "检测到 7 组同题干同答案近重复变体（已保留供临床情境对比，未静默删除）。"
+      ],
+      "excludedSources": [
+        {
+          "path": "耳鼻喉/耳鼻咽喉头颈外科学题库_Azwtx4xz_350题.md & JnJTWWp9_945题.md",
+          "reason": "与对应 .json 文件同源重复，以结构化 JSON 为准"
+        },
+        {
+          "path": "耳鼻喉/学长经验与攻略/url1_...md#单选回忆区",
+          "reason": "单选部分为无完整选项的口诀/条文回忆，已仅提取其中的简答与病例分析题"
+        }
+      ]
+    },
+    {
+      "id": "infectious_diseases",
+      "name": "传染病学",
+      "status": "active",
+      "rawObjectiveParsed": 897,
+      "rawSubjectiveParsed": 85,
+      "nearDuplicatesDetected": 0,
+      "stats": {
+        "objectiveTotal": 895,
+        "byType": {
+          "single": 895,
+          "multi": 0,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 85,
+        "byCardType": {
+          "term_zh": 19,
+          "term_en": 14,
+          "short_answer": 36,
+          "case_analysis": 16
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 6,
+        "quickNotesCount": 2,
+        "mindMapsCount": 0,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 2,
+        "ocrWhitespaceFixedCount": 895
+      },
+      "anomalies": [
+        "本科目无独立临床/解剖图解文件夹（diagramsCount = 0），已正常标注。",
+        "本科目暂无思维导图图片资产（mindMapsCount = 0），主攻速记宝典与题库。"
+      ],
+      "excludedSources": [
+        {
+          "path": "传染病学/传染病学试卷.pdf",
+          "reason": "86 页纯扫描图片 PDF（可提取文本字符数 = 0），阶段一跳过并记录至质检报告"
+        },
+        {
+          "path": "传染病学/传染病学期末复习终极通关宝典.docx",
+          "reason": "工作区根目录同名 .md 宝典的 Word 导出副本，避免重复解析"
+        },
+        {
+          "path": "传染病学/传染病学全章节系统复习与通关大典.docx",
+          "reason": "工作区根目录同名 .md 大典的 Word 导出副本，避免重复解析"
+        }
+      ]
+    },
+    {
+      "id": "emergency_medicine",
+      "name": "急诊医学",
+      "status": "reserved",
+      "rawObjectiveParsed": 0,
+      "rawSubjectiveParsed": 0,
+      "nearDuplicatesDetected": 0,
+      "stats": {
+        "objectiveTotal": 0,
+        "byType": {
+          "single": 0,
+          "multi": 0,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 0,
+        "byCardType": {
+          "term_zh": 0,
+          "term_en": 0,
+          "short_answer": 0,
+          "case_analysis": 0
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 0,
+        "quickNotesCount": 0,
+        "mindMapsCount": 0,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 0,
+        "ocrWhitespaceFixedCount": 0
+      },
+      "anomalies": [],
+      "excludedSources": [
+        {
+          "path": "急诊医学/*.pptx, *.pdf, *.docx",
+          "reason": "阶段一预留科目槽位（status: reserved），暂不生成题库分片"
+        }
+      ]
+    },
+    {
+      "id": "dermatology",
+      "name": "皮肤性病学",
+      "status": "reserved",
+      "rawObjectiveParsed": 0,
+      "rawSubjectiveParsed": 0,
+      "nearDuplicatesDetected": 0,
+      "stats": {
+        "objectiveTotal": 0,
+        "byType": {
+          "single": 0,
+          "multi": 0,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 0,
+        "byCardType": {
+          "term_zh": 0,
+          "term_en": 0,
+          "short_answer": 0,
+          "case_analysis": 0
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 0,
+        "quickNotesCount": 0,
+        "mindMapsCount": 0,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 0,
+        "ocrWhitespaceFixedCount": 0
+      },
+      "anomalies": [],
+      "excludedSources": [
+        {
+          "path": "皮肤性病学/*.pptx, *.pdf, *.zip",
+          "reason": "阶段一预留科目槽位（status: reserved），暂不生成题库分片"
+        }
+      ]
+    }
+  ]
+}

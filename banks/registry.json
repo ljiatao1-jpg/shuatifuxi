@@ -1,0 +1,286 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-20T07:31:04Z",
+  "subjects": [
+    {
+      "id": "stomatology",
+      "name": "口腔医学",
+      "shortName": "口腔",
+      "englishName": "Stomatology",
+      "status": "active",
+      "order": 1,
+      "bankPath": "./banks/stomatology.json",
+      "accentColor": "#2B6E63",
+      "description": "佛脚题库 516 题 + 讲义十大红黑榜勘误 + Top 8 英文模板/Top 15 简答/5 大病例 + 9 导图 12 图谱",
+      "stats": {
+        "objectiveTotal": 428,
+        "byType": {
+          "single": 398,
+          "multi": 30,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 69,
+        "byCardType": {
+          "term_zh": 0,
+          "term_en": 8,
+          "short_answer": 51,
+          "case_analysis": 10
+        },
+        "errataAttachedCount": 13,
+        "errataSubjectCount": 10,
+        "quickNotesCount": 4,
+        "mindMapsCount": 9,
+        "diagramsCount": 12,
+        "dedupRemovedCount": 88,
+        "ocrWhitespaceFixedCount": 27
+      }
+    },
+    {
+      "id": "general_medicine",
+      "name": "全科医学",
+      "shortName": "全科",
+      "englishName": "General Practice",
+      "status": "active",
+      "order": 2,
+      "bankPath": "./banks/general_medicine.json",
+      "accentColor": "#255899",
+      "description": "期末真题 87 题 + S3 课后测验 97 题 + 11 年卷 89 题 + 十二大红黑榜勘误 + 名解/简答/病例 + 9 导图 10 图解",
+      "stats": {
+        "objectiveTotal": 267,
+        "byType": {
+          "single": 248,
+          "multi": 19,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 149,
+        "byCardType": {
+          "term_zh": 44,
+          "term_en": 56,
+          "short_answer": 39,
+          "case_analysis": 10
+        },
+        "errataAttachedCount": 8,
+        "errataSubjectCount": 14,
+        "quickNotesCount": 5,
+        "mindMapsCount": 9,
+        "diagramsCount": 10,
+        "dedupRemovedCount": 83,
+        "ocrWhitespaceFixedCount": 3
+      }
+    },
+    {
+      "id": "neuropsychiatry",
+      "name": "神经精神病学",
+      "shortName": "神精",
+      "englishName": "Neurology & Psychiatry",
+      "status": "active",
+      "order": 3,
+      "bankPath": "./banks/neuropsychiatry.json",
+      "accentColor": "#5B4B8A",
+      "description": "双题库 508 题（v_mCr14l + rMVTKPB0）+ 81 道简答汇总 + 讲义名解/英文大题/病例 + 9 导图 11 图谱",
+      "stats": {
+        "objectiveTotal": 413,
+        "byType": {
+          "single": 402,
+          "multi": 11,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 182,
+        "byCardType": {
+          "term_zh": 46,
+          "term_en": 27,
+          "short_answer": 102,
+          "case_analysis": 7
+        },
+        "errataAttachedCount": 7,
+        "errataSubjectCount": 7,
+        "quickNotesCount": 4,
+        "mindMapsCount": 9,
+        "diagramsCount": 11,
+        "dedupRemovedCount": 95,
+        "ocrWhitespaceFixedCount": 81
+      }
+    },
+    {
+      "id": "ophthalmology",
+      "name": "眼科学",
+      "shortName": "眼科",
+      "englishName": "Ophthalmology",
+      "status": "active",
+      "order": 4,
+      "bankPath": "./banks/ophthalmology.json",
+      "accentColor": "#0E7490",
+      "description": "六大 JSON 题库（含 613 题主治病例 A3/A4 串题与 k=6 主观题）+ 高分宝典/专业英语指南 + 12 思维导图",
+      "stats": {
+        "objectiveTotal": 3994,
+        "byType": {
+          "single": 3334,
+          "multi": 660,
+          "judge": 0,
+          "a3a4": 611
+        },
+        "caseGroupCount": 215,
+        "subjectiveTotal": 183,
+        "byCardType": {
+          "term_zh": 75,
+          "term_en": 46,
+          "short_answer": 49,
+          "case_analysis": 13
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 12,
+        "quickNotesCount": 6,
+        "mindMapsCount": 12,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 327,
+        "ocrWhitespaceFixedCount": 773
+      }
+    },
+    {
+      "id": "ent",
+      "name": "耳鼻喉",
+      "shortName": "耳鼻喉",
+      "englishName": "Otorhinolaryngology (ENT)",
+      "status": "active",
+      "order": 5,
+      "bankPath": "./banks/ent.json",
+      "accentColor": "#B45309",
+      "description": "双 JSON 题库 1,295 题（含 64 判断题与 A3/A4 病例串题）+ 讲义 Top 25 名解/Top 16 简答/6 病例 + 8 导图 29 图谱",
+      "stats": {
+        "objectiveTotal": 1202,
+        "byType": {
+          "single": 1036,
+          "multi": 102,
+          "judge": 64,
+          "a3a4": 10
+        },
+        "caseGroupCount": 2,
+        "subjectiveTotal": 108,
+        "byCardType": {
+          "term_zh": 10,
+          "term_en": 53,
+          "short_answer": 39,
+          "case_analysis": 6
+        },
+        "errataAttachedCount": 18,
+        "errataSubjectCount": 9,
+        "quickNotesCount": 3,
+        "mindMapsCount": 8,
+        "diagramsCount": 29,
+        "dedupRemovedCount": 93,
+        "ocrWhitespaceFixedCount": 679
+      }
+    },
+    {
+      "id": "infectious_diseases",
+      "name": "传染病学",
+      "shortName": "传染病",
+      "englishName": "Infectious Diseases",
+      "status": "active",
+      "order": 6,
+      "bankPath": "./banks/infectious_diseases.json",
+      "accentColor": "#9F1239",
+      "description": "900 题库（897 道有答案单选）+ 爱课题目/公众号真题总结 + 终极通关宝典 20 名解/10 简答/4 病例",
+      "stats": {
+        "objectiveTotal": 895,
+        "byType": {
+          "single": 895,
+          "multi": 0,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 85,
+        "byCardType": {
+          "term_zh": 19,
+          "term_en": 14,
+          "short_answer": 36,
+          "case_analysis": 16
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 6,
+        "quickNotesCount": 2,
+        "mindMapsCount": 0,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 2,
+        "ocrWhitespaceFixedCount": 895
+      }
+    },
+    {
+      "id": "emergency_medicine",
+      "name": "急诊医学",
+      "shortName": "急诊",
+      "englishName": "Emergency Medicine",
+      "status": "reserved",
+      "order": 7,
+      "bankPath": null,
+      "accentColor": "#DC2626",
+      "description": "预留扩展槽位（工作区已备授课课件、考纲及通关宝典，待后续阶段接入题库与导图）",
+      "stats": {
+        "objectiveTotal": 0,
+        "byType": {
+          "single": 0,
+          "multi": 0,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 0,
+        "byCardType": {
+          "term_zh": 0,
+          "term_en": 0,
+          "short_answer": 0,
+          "case_analysis": 0
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 0,
+        "quickNotesCount": 0,
+        "mindMapsCount": 0,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 0,
+        "ocrWhitespaceFixedCount": 0
+      }
+    },
+    {
+      "id": "dermatology",
+      "name": "皮肤性病学",
+      "shortName": "皮肤",
+      "englishName": "Dermatology & Venereology",
+      "status": "reserved",
+      "order": 8,
+      "bankPath": null,
+      "accentColor": "#7C3AED",
+      "description": "预留扩展槽位（工作区已备授课课件及压缩归档，待后续阶段接入题库与皮损图谱）",
+      "stats": {
+        "objectiveTotal": 0,
+        "byType": {
+          "single": 0,
+          "multi": 0,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 0,
+        "byCardType": {
+          "term_zh": 0,
+          "term_en": 0,
+          "short_answer": 0,
+          "case_analysis": 0
+        },
+        "errataAttachedCount": 0,
+        "errataSubjectCount": 0,
+        "quickNotesCount": 0,
+        "mindMapsCount": 0,
+        "diagramsCount": 0,
+        "dedupRemovedCount": 0,
+        "ocrWhitespaceFixedCount": 0
+      }
+    }
+  ]
+}

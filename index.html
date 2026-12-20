@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="warm-paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <meta name="theme-color" content="#FAF6EE" />
+    <link rel="icon" type="image/svg+xml" href="./icons/pwa-192x192.svg" />
+    <link rel="apple-touch-icon" href="./icons/pwa-192x192.svg" />
+    <title>医学生期末刷题系统 · 护眼轻量复习站</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('medquiz_theme');
+          var valid = saved === 'warm-paper' || saved === 'clinical-slate' || saved === 'night-dark';
+          var theme = valid ? saved : 'warm-paper';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute(
+              'content',
+              theme === 'night-dark' ? '#12171D' : theme === 'clinical-slate' ? '#F1F5F9' : '#FAF6EE'
+            );
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'warm-paper');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-cQ0GIA0h.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0Oja7KS.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
