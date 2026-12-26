@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T07:31:04Z",
+  "generatedAt": "2026-12-26T12:36:45Z",
   "subjects": [
     {
       "id": "stomatology",
@@ -213,12 +213,47 @@
       }
     },
     {
+      "id": "rehabilitation_medicine",
+      "name": "康复医学",
+      "shortName": "康复",
+      "englishName": "Rehabilitation Medicine",
+      "status": "active",
+      "order": 7,
+      "bankPath": "./banks/rehabilitation_medicine.json",
+      "accentColor": "#0F766E",
+      "description": "一临+二临 29 套课件全融合 · 315 题（6大子题库含历年选择汇总去重+课件核验）+ 25 条勘误纠偏 + 50 闪卡 + 20 图 + 内置讲义联动",
+      "stats": {
+        "objectiveTotal": 315,
+        "byType": {
+          "single": 262,
+          "multi": 53,
+          "judge": 0,
+          "a3a4": 0
+        },
+        "caseGroupCount": 0,
+        "subjectiveTotal": 50,
+        "byCardType": {
+          "term_zh": 12,
+          "term_en": 7,
+          "short_answer": 24,
+          "case_analysis": 7
+        },
+        "errataAttachedCount": 51,
+        "errataSubjectCount": 25,
+        "quickNotesCount": 3,
+        "mindMapsCount": 9,
+        "diagramsCount": 11,
+        "dedupRemovedCount": 155,
+        "ocrWhitespaceFixedCount": 2
+      }
+    },
+    {
       "id": "emergency_medicine",
       "name": "急诊医学",
       "shortName": "急诊",
       "englishName": "Emergency Medicine",
       "status": "reserved",
-      "order": 7,
+      "order": 8,
       "bankPath": null,
       "accentColor": "#DC2626",
       "description": "预留扩展槽位（工作区已备授课课件、考纲及通关宝典，待后续阶段接入题库与导图）",
@@ -253,7 +288,7 @@
       "shortName": "皮肤",
       "englishName": "Dermatology & Venereology",
       "status": "reserved",
-      "order": 8,
+      "order": 9,
       "bankPath": null,
       "accentColor": "#7C3AED",
       "description": "预留扩展槽位（工作区已备授课课件及压缩归档，待后续阶段接入题库与皮损图谱）",
