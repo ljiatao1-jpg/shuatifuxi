@@ -1,23 +1,23 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T12:36:45Z",
+  "generatedAt": "2026-12-26T12:53:51Z",
   "totals": {
     "activeSubjects": 7,
     "reservedSubjects": 2,
-    "objectiveTotal": 7514,
-    "singleTotal": 6575,
-    "multiTotal": 875,
+    "objectiveTotal": 7510,
+    "singleTotal": 6573,
+    "multiTotal": 873,
     "judgeTotal": 64,
     "a3a4Total": 621,
     "caseGroupTotal": 217,
     "subjectiveTotal": 826,
-    "errataAttachedTotal": 97,
+    "errataAttachedTotal": 96,
     "errataSubjectTotal": 83,
     "quickNotesTotal": 27,
     "mindMapsTotal": 56,
     "diagramsTotal": 73,
-    "dedupRemovedTotal": 843,
-    "ocrWhitespaceFixedTotal": 2460
+    "dedupRemovedTotal": 688,
+    "ocrWhitespaceFixedTotal": 2467
   },
   "subjects": [
     {
@@ -352,14 +352,14 @@
       "id": "rehabilitation_medicine",
       "name": "康复医学",
       "status": "active",
-      "rawObjectiveParsed": 470,
+      "rawObjectiveParsed": 311,
       "rawSubjectiveParsed": 50,
-      "nearDuplicatesDetected": 13,
+      "nearDuplicatesDetected": 0,
       "stats": {
-        "objectiveTotal": 315,
+        "objectiveTotal": 311,
         "byType": {
-          "single": 262,
-          "multi": 53,
+          "single": 260,
+          "multi": 51,
           "judge": 0,
           "a3a4": 0
         },
@@ -371,35 +371,24 @@
           "short_answer": 24,
           "case_analysis": 7
         },
-        "errataAttachedCount": 51,
+        "errataAttachedCount": 50,
         "errataSubjectCount": 25,
         "quickNotesCount": 3,
         "mindMapsCount": 9,
         "diagramsCount": 11,
-        "dedupRemovedCount": 155,
-        "ocrWhitespaceFixedCount": 2
+        "dedupRemovedCount": 0,
+        "ocrWhitespaceFixedCount": 9
       },
-      "anomalies": [
-        "答案冲突去重: 保留 [rehab_历年选择汇总#24 ans=E]，剔除同题不同答 [rehab_2021_real_50#24 ans=B]（题干: 颈椎病发病与下述哪项原因不相关( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#35 ans=C]，剔除同题不同答 [rehab_2021_real_50#35 ans=A]（题干: 腰椎间盘突出症患者急性期最基本的康复治疗方法为( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#39 ans=A]，剔除同题不同答 [rehab_2021_real_50#39 ans=C]（题干: 红外线禁忌症有( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#48 ans=ABC]，剔除同题不同答 [rehab_2021_real_50#48 ans=ABCDE]（题干: 以下哪些是关节活动范围评定的常用测量工具( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#72 ans=E]，剔除同题不同答 [rehab_clinical_60#23 ans=A]（题干: 髋关节前屈屈肌3级肌力的最佳检查方法( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#82 ans=C]，剔除同题不同答 [rehab_clinical_60#33 ans=A]（题干: 低频电疗的电流形式不包括( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#91 ans=C]，剔除同题不同答 [rehab_clinical_60#42 ans=B]（题干: 人体重力会影响( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#106 ans=ACDE]，剔除同题不同答 [rehab_clinical_60#62 ans=ABCDE]（题干: ADL评定内容包括( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#109 ans=ACD]，剔除同题不同答 [rehab_clinical_60#65 ans=ABCD]（题干: 低频电治疗特点包括( )...）",
-        "答案冲突去重: 保留 [rehab_历年选择汇总#51 ans=C]，剔除同题不同答 [rehab_历年选择汇总#213 ans=B]（题干: 超声波治疗的最基本原理是( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_2021_real_50#47 ans=BCDE]，剔除 [rehab_历年选择汇总#47 ans=ABCDE]（题干: 失语症的治疗作用有( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_clinical_60#7 ans=B]，剔除 [rehab_历年选择汇总#56 ans=D]（题干: 磁疗的禁忌症是( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_clinical_60#57 ans=ACDE]，剔除 [rehab_历年选择汇总#101 ans=ABCDE]（题干: 失语症评定内容包括( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_clinical_60#61 ans=AC]，剔除 [rehab_历年选择汇总#105 ans=ABC]（题干: 关节松动术的治疗作用包括( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_ppt_24#4 ans=A]，剔除 [rehab_历年选择汇总#4687 ans=E]（题干: 以下哪些物理因子可以促进骨痂形成，治疗骨不连( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_ppt_24#10 ans=B]，剔除 [rehab_历年选择汇总#4692 ans=E]（题干: 下列理疗方法中，哪些可以用于消除急性炎症?( )...）",
-        "答案冲突去重(康复语义对齐): 保留 [rehab_ppt_24#16 ans=BE]，剔除 [rehab_历年选择汇总#4697 ans=C]（题干: 可用于痛治疗的方法有:( )...）",
-        "检测到 13 组同题干同答案近重复变体（已保留供临床情境对比，未静默删除）。"
-      ],
+      "anomalies": [],
       "excludedSources": [
+        {
+          "path": "康复医学/康复医学题库_*.json & 康复医学佛脚题库_*_262题.json/.md",
+          "reason": "6 套原始分卷已严格按优先级去重合并为《康复医学选择题全量去重合并版_311题.json》，原始文件仅留作溯源归档"
+        },
+        {
+          "path": "康复医学/康复医学选择题全量去重合并版_311题全解析.md",
+          "reason": "对应 311 题 JSON 的可读版 Markdown 导出，避免重复解析"
+        },
         {
           "path": "康复医学/康复医学全章节系统复习讲义_高亮重点导图解剖版.docx",
           "reason": "对应 .md 源码的编译版 Word 讲义，避免重复解析"

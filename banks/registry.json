@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-26T12:36:45Z",
+  "generatedAt": "2026-12-26T12:53:51Z",
   "subjects": [
     {
       "id": "stomatology",
@@ -221,12 +221,12 @@
       "order": 7,
       "bankPath": "./banks/rehabilitation_medicine.json",
       "accentColor": "#0F766E",
-      "description": "一临+二临 29 套课件全融合 · 315 题（6大子题库含历年选择汇总去重+课件核验）+ 25 条勘误纠偏 + 50 闪卡 + 20 图 + 内置讲义联动",
+      "description": "一临+二临 29 套课件全融合 · 6 卷合一去重精校 311 题（单选260+多选51）+ 25 条勘误 + 50 闪卡 + 20 图 + 内置讲义联动",
       "stats": {
-        "objectiveTotal": 315,
+        "objectiveTotal": 311,
         "byType": {
-          "single": 262,
-          "multi": 53,
+          "single": 260,
+          "multi": 51,
           "judge": 0,
           "a3a4": 0
         },
@@ -238,13 +238,13 @@
           "short_answer": 24,
           "case_analysis": 7
         },
-        "errataAttachedCount": 51,
+        "errataAttachedCount": 50,
         "errataSubjectCount": 25,
         "quickNotesCount": 3,
         "mindMapsCount": 9,
         "diagramsCount": 11,
-        "dedupRemovedCount": 155,
-        "ocrWhitespaceFixedCount": 2
+        "dedupRemovedCount": 0,
+        "ocrWhitespaceFixedCount": 9
       }
     },
     {
